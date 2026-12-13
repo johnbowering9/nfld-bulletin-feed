@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13T17:00:53.211102+00:00",
+  "updated_at": "2026-12-13T17:15:44.256066+00:00",
   "source": "NFLD Bulletin (Facebook)",
   "page_title": "NFLD Bulletin | Facebook",
   "posts": [
     {
       "text": "35+ POLES DOWN, CREWS ARRIVE ON FOGO ISLAND TO BEGIN RESTORATION WORK\n(Dec 13th)\nNewfoundland and Labrador Hydro says additional crews have arrived on Fogo Island to assist with ongoing power restoration efforts following significant storm damage to electrical infrastructure on Fogo Island and Change Islands.\nIn an update issued Sunday morning (December 13) at 10:30 a.m., Hydro confirmed that crews from operational areas across the island have arrived on Fogo Island to help with restoration work.\nThe ferry has also returned to Farewell and is preparing to transport a contractor to Fogo Island, along with additional crews heading to Change Islands to begin restoration efforts there.\nAccording to Hydro, more than 35 power poles are down across Fogo Island and Change Islands, along with severe damage to distribution lines and other electrical equipment.\nHydro says there is considerable work ahead, but crews are working to safely restore power as quickly as possible.\nThe utility thanked customers in the affected areas for their patience and reminded residents to stay safe while restoration efforts continue.\nFurther updates will be shared as more information becomes available.\n Newfoundland and Labrador Hydro",
       "url": "https://www.facebook.com/NFLDBulletin/posts/pfbid02Na88bPQpnZifwDHYFgVW1ZZ12k8dBBMPGKp9Zv5fXmyJ2kXjHSA6tVREwu97vhDEl",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/938890536_122219673794836930_699116795971389492_n.jpg?stp=dst-jpg_tt6&cstp=mx1346x1800&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2X4W5oXeOpMQ7kNvwGltfV_&_nc_oc=AdqRR-_Z4XgfmYP0OXntbKGLEQTRxk_YfQPyjNQLJC3prVeixz2YcLSoOgoARfia_Is&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=01pppsi81urFckKXBuZT6A&_nc_ss=79389&oh=00_AQXvKrW5O4Bf1WQlplgZwSqfAuVLP6VktxpxrTM7l5y8RA&oe=6B24B87F",
-      "likes": 115,
+      "image": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/938890536_122219673794836930_699116795971389492_n.jpg?stp=dst-jpg_tt6&cstp=mx1346x1800&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=2X4W5oXeOpMQ7kNvwGbxPTM&_nc_oc=AdriaNsTpJGi7fpRaJpucPJwHDwNhBjSVa6RpWYDszN3c8l37yE5YehB_aPD3dHQIUU&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=X2g1k1_7Lm6bV64MKwZlXw&_nc_ss=79389&oh=00_AQU7WWwoxlUYc0h60XIwW2XGikkZ5a1-ZFolIp6vbQ8UZQ&oe=6B24B87F",
+      "likes": 128,
       "comments": 0,
       "shares": 0,
       "first_seen": "2026-12-13T15:00:52.733346+00:00"
@@ -54,7 +54,7 @@
       "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/938652155_2581423509028680_2217875986405929304_n.png?stp=dst-jpg_tt6&cstp=mx1320x743&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=PTn3XUGquWUQ7kNvwEZL9Si&_nc_oc=AdoQPXRsKGx9-K44lVn0xHlBIKhgDr8PAw1vQQrsmc6HTmThPCotmwYw0ljCgX2fAP0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=dp-EwbGwVSIgAVaRhxJ_Yg&_nc_ss=79389&oh=00_AQVzEW0A-UB75Dp6vRSLypg692-7FoBqHV25L4ZD0Yv6JQ&oe=6B23EADA",
       "likes": 17,
       "comments": 1,
-      "shares": 3,
+      "shares": 4,
       "first_seen": "2026-12-13T01:00:53.210329+00:00"
     },
     {
@@ -63,7 +63,7 @@
       "image": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.99422-6/938652155_2581423509028680_2217875986405929304_n.png?stp=dst-jpg_tt6&cstp=mx1320x743&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=PTn3XUGquWUQ7kNvwG8hKy5&_nc_oc=AdrOtCeIZTDDh5F4UxtQuKXU8Mgu_RHEnyFYbaoh84_eQagLmle5RU_zJcsSuuDXn98&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=FuXmvIxBhFIXkoOCIRYM-g&_nc_ss=79389&oh=00_AQW49dke5Wg2CA0kG86ik2Vk0LXObccTb8tM4Jlm95wndQ&oe=6B23B29A",
       "likes": 17,
       "comments": 1,
-      "shares": 3,
+      "shares": 4,
       "first_seen": "2026-12-12T23:45:41.881285+00:00"
     },
     {
@@ -398,15 +398,6 @@
       "comments": 10,
       "shares": 21,
       "first_seen": "2026-12-11T18:00:53.297242+00:00"
-    },
-    {
-      "text": "WOMAN CHARGED FOLLOWING SHOPLIFTING IN GANDER\n(Dec 11th)\nGander RCMP have arrested and charged a 42-year-old woman from Gambo following a reported shoplifting theft involving two individuals at a local business.\nOn Thursday, December 10, shortly after 2:00 p.m., officers responded to a reported theft at a dollar store on Airport Boulevard in Gander.\nPolice identified one of the suspects and later located the woman walking along Pinedo Road, where she was arrested without incident.\nA subsequent search resulted in officers locating and seizing a number of stolen items.\nThe 42-year-old woman has been charged with theft under $5,000 under the Criminal Code. She was released from custody with conditions and is scheduled to appear in court in March 2027.\nThe investigation remains ongoing as police continue efforts to identify the second individual involved.\nAnyone who witnessed the incident or has information that could assist investigators is asked to contact Gander RCMP at 709-256-6841.",
-      "url": "https://www.facebook.com/NFLDBulletin/posts/pfbid02zMDvxaDDDZxvjyofbHuwa36fPBpAXQFELQvoFPEc7Lb7ZBJTP7vfSWw7Z3Q9DLbVl",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/937460591_1186135887193849_4838465622776991042_n.png?stp=dst-jpg_tt6&cstp=mx2048x1151&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=bzxU3VN15jQQ7kNvwFMnFwW&_nc_oc=AdoQE4jcjuN9x9JYIDs-SmZVXQNrfl-yHsdTV2mk7ncDLih7smif5ZW2ryp5blVvoyk&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=1RtZPBVTv-26Godj3wDQ1A&_nc_ss=79389&oh=00_AQXUSqlqMzb5AsYJTIrJ7RaUnpbH5TOl97mLZruwxqt-8Q&oe=6B221B34",
-      "likes": 32,
-      "comments": 22,
-      "shares": 16,
-      "first_seen": "2026-12-11T17:00:57.332608+00:00"
     }
   ]
 }
